@@ -1,0 +1,145 @@
+/* ===== PAGE BASE ===== */
+body {
+  background-color: beige;
+  font-family: sans-serif;
+  color: #1f2937;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* ===== NAVIGATION ===== */
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.nav-link {
+  text-decoration: none;
+  padding: 8px 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 999px;
+  background-color: #f9fafb;
+  color: #111827;
+  font-size: 14px;
+}
+
+.nav-link:hover {
+  background-color: #eef6ff;
+}
+
+/* ===== LAYOUT ===== */
+.container {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 24px;
+  background-color: #ffffff;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+}
+
+/* ===== HEADINGS ===== */
+h1 {
+  font-size: 32px;
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+h2 {
+  font-size: 22px;
+  margin-top: 26px;
+  margin-bottom: 10px;
+  border-bottom: 2px solid #e5e7eb;
+  padding-bottom: 6px;
+}
+
+h3 {
+  font-size: 18px;
+  margin-top: 18px;
+  margin-bottom: 8px;
+}
+
+/* ===== PARAGRAPHS ===== */
+p {
+  font-size: 14px;
+  margin-bottom: 14px;
+}
+
+/* ===== LISTS ===== */
+ul, ol {
+  font-size: 14px;
+  margin: 8px 0 18px 22px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+/* ===== IMAGE ===== */
+img {
+  width: 320px;
+  max-width: 100%;
+  display: block;
+  margin: 14px auto 6px auto;
+  border-radius: 12px;
+  border: 2px solid #cfe3f1;
+}
+
+/* Optional: a larger profile image */
+.hero-img {
+  width: 300px;
+}
+
+/* ===== HR ===== */
+hr {
+  width: 50%;
+  margin: auto;
+}
+
+/* ===== FLEXBOX CARDS (What I Learned) ===== */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.card {
+  flex: 1 1 260px;
+  max-width: 340px;
+  background-color: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 14px;
+}
+
+.card h3 {
+  text-align: left;
+}
+
+/* ===== FLEXBOX GALLERY ===== */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 14px;
+}
+
+.gallery-img {
+  width: 240px;
+}
+
+/* ===== SMALL NOTE TEXT (optional) ===== */
+.note {
+  font-size: 12px;
+  color: #6b7280;
+  text-align: center;
+  margin-top: 6px;
+}
+
+

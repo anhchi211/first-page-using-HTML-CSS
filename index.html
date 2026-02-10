@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>My Page: HTML &amp; CSS Practice</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <!-- Page container (div) so we can style layout nicely -->
+    <div class="container">
+
+      <!-- Simple navigation -->
+      <div class="nav">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="mygallery.html">My Gallery</a>
+      </div>
+
+      <h1>My Profile</h1>
+
+      <img class="hero-img" src="Chi.jpeg" alt="my picture">
+      <p class="note">(Personal photo)</p>
+
+      <h2>About Me</h2>
+
+      <!-- List practice: ol + li -->
+      <ol>
+        <li>Name: Chi</li>
+        <li>Age: 26</li>
+        <li>Profession: Student</li>
+      </ol>
+
+      <hr>
+
+      <h2>What I Learned (HTML, CSS &amp; Flexbox)</h2>
+
+      <!-- Flexbox cards: using only concepts learned -->
+      <div class="cards">
+
+        <div class="card">
+          <h3>HTML Basics</h3>
+          <ul>
+            <li>Headings: h1, h2, h3</li>
+            <li>Paragraph: p</li>
+            <li>Lists: ul, ol, li</li>
+            <li>Images: img with alt</li>
+            <li>Divider: hr</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>DIV &amp; Class</h3>
+          <ul>
+            <li>div is a container (a box) for grouping elements</li>
+            <li>Use class to style a specific part</li>
+            <li>CSS class selector starts with a dot (.)</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>CSS Styling</h3>
+          <ul>
+            <li>Color, font-family, font-size</li>
+            <li>Margin &amp; padding (spacing)</li>
+            <li>Border &amp; border-radius (rounded corners)</li>
+            <li>Text-align, text-decoration, letter-spacing</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Flexbox Layout</h3>
+          <ul>
+            <li>display: flex (activate flex)</li>
+            <li>flex-direction: row / column</li>
+            <li>justify-content (main axis)</li>
+            <li>align-items (cross axis)</li>
+            <li>flex-wrap: wrap (wrap items)</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <p class="note">
+        Quick rule: <b>row</b> → justify aligns left/right, align aligns up/down. <b>column</b> → justify aligns up/down, align aligns left/right.
+      </p>
+
+    </div>
+  </body>
+</html>
